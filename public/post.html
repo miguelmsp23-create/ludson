@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publicação — Caderno Verde</title>
+  <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/img/logo.svg" alt="" width="40" height="40">
+        <span><strong>Caderno Verde</strong><small>notas de jardinagem urbana</small></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="/">Início</a>
+        <a class="btn btn-primary btn-sm" href="/escrever.html">✎ Escrever</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div id="post" class="container narrow" aria-live="polite">
+      <div class="skeleton skeleton-lg"></div>
+    </div>
+    <section id="related-wrap" class="container" hidden>
+      <h2 class="section-title">Continue lendo</h2>
+      <div class="grid" id="related"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Caderno Verde</strong> · cultivado com paciência e café ☕</p>
+      <p>© <span data-year></span> · Blog pessoal sobre jardinagem urbana</p>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/post.js"></script>
+</body>
+</html>

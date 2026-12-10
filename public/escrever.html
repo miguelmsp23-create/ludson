@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escrever — Caderno Verde</title>
+  <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/img/logo.svg" alt="" width="40" height="40">
+        <span><strong>Caderno Verde</strong><small>notas de jardinagem urbana</small></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="/">Início</a>
+        <a class="btn btn-primary btn-sm" href="/escrever.html" aria-current="page">✎ Escrever</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <div class="page-head">
+      <p class="eyebrow">Área do autor</p>
+      <h1>Nova publicação</h1>
+      <p>Escreva um artigo, tutorial, dica ou notícia. A pré-visualização ao lado mostra como ficará no blog.</p>
+    </div>
+
+    <div class="editor">
+      <form id="post-form" class="form" novalidate>
+        <div class="form-alert" id="form-alert" role="alert" hidden></div>
+
+        <div class="field">
+          <label for="title">Título</label>
+          <input id="title" name="title" maxlength="140" required placeholder="Ex.: Como cultivar manjericão no vaso">
+          <p class="error" data-error="title"></p>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="author">Autor(a)</label>
+            <input id="author" name="author" maxlength="60" required placeholder="Seu nome">
+            <p class="error" data-error="author"></p>
+          </div>
+          <div class="field">
+            <label for="category">Categoria</label>
+            <select id="category" name="category" required>
+              <option value="">Selecione…</option>
+              <option>Artigo</option>
+              <option>Tutorial</option>
+              <option>Dica</option>
+              <option>Notícia</option>
+            </select>
+            <p class="error" data-error="category"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="summary">Resumo <span class="counter" id="summary-count">0/280</span></label>
+          <textarea id="summary" name="summary" rows="2" maxlength="280" required placeholder="Uma ou duas frases que aparecem na página inicial."></textarea>
+          <p class="error" data-error="summary"></p>
+        </div>
+
+        <div class="field">
+          <label for="cover_url">Imagem de capa <span class="optional">(opcional — link da imagem)</span></label>
+          <input id="cover_url" name="cover_url" type="url" placeholder="https://…">
+          <p class="hint">Sem imagem? O blog gera uma capa ilustrada automaticamente.</p>
+          <p class="error" data-error="cover_url"></p>
+        </div>
+
+        <div class="field">
+          <label for="content">Conteúdo</label>
+          <div class="md-toolbar" role="toolbar" aria-label="Formatação">
+            <button type="button" data-md="h2" title="Subtítulo">T</button>
+            <button type="button" data-md="bold" title="Negrito"><b>B</b></button>
+            <button type="button" data-md="italic" title="Itálico"><i>I</i></button>
+            <button type="button" data-md="ul" title="Lista">•</button>
+            <button type="button" data-md="ol" title="Lista numerada">1.</button>
+            <button type="button" data-md="quote" title="Citação">❝</button>
+            <button type="button" data-md="link" title="Link">🔗</button>
+          </div>
+          <textarea id="content" name="content" rows="16" required placeholder="Escreva aqui… Deixe uma linha em branco entre parágrafos. Use ## para subtítulos, **negrito** e - para listas."></textarea>
+          <p class="error" data-error="content"></p>
+        </div>
+
+        <div class="form-actions">
+          <a class="btn btn-ghost" href="/">Cancelar</a>
+          <button type="submit" class="btn btn-primary" id="submit">Publicar</button>
+        </div>
+      </form>
+
+      <aside class="preview" aria-label="Pré-visualização">
+        <p class="preview-label">Pré-visualização</p>
+        <div id="preview-card"></div>
+        <div class="prose prose-sm" id="preview-body"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Caderno Verde</strong> · cultivado com paciência e café ☕</p>
+      <p>© <span data-year></span> · Blog pessoal sobre jardinagem urbana</p>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/escrever.js"></script>
+</body>
+</html>

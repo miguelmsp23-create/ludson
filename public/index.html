@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caderno Verde — notas de jardinagem urbana</title>
+  <meta name="description" content="Tutoriais, dicas e histórias sobre plantas, hortas e jardinagem em espaços pequenos.">
+  <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/img/logo.svg" alt="" width="40" height="40">
+        <span><strong>Caderno Verde</strong><small>notas de jardinagem urbana</small></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="/" aria-current="page">Início</a>
+        <a class="btn btn-primary btn-sm" href="/escrever.html">✎ Escrever</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">Diário de quem planta em apartamento</p>
+          <h1>Um caderno para quem <br>quer <em>pôr a mão na terra</em>.</h1>
+          <p class="hero-lead">Tutoriais, dicas rápidas e notícias sobre hortas, vasos e plantas que cabem em qualquer cantinho da cidade.</p>
+        </div>
+        <svg class="hero-art" viewBox="0 0 220 220" aria-hidden="true">
+          <circle cx="110" cy="110" r="100" fill="var(--sun)" opacity=".9"/>
+          <path d="M110 200 C110 150 110 120 110 70" stroke="var(--ink)" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M110 120 C70 120 55 90 60 70 C90 70 110 90 110 120 Z" fill="var(--moss)"/>
+          <path d="M110 100 C150 100 165 70 160 45 C130 45 110 70 110 100 Z" fill="var(--leaf)"/>
+          <path d="M110 150 C80 155 62 140 58 125 C82 120 104 130 110 150 Z" fill="var(--leaf)"/>
+          <rect x="75" y="180" width="70" height="28" rx="4" fill="var(--clay)"/>
+          <rect x="70" y="174" width="80" height="12" rx="3" fill="var(--clay-dark)"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="toolbar">
+        <div class="chips" id="chips" role="tablist" aria-label="Filtrar por categoria"></div>
+        <form class="search" id="search-form" role="search">
+          <label class="sr-only" for="q">Buscar publicações</label>
+          <input id="q" name="q" type="search" placeholder="Buscar no caderno…" autocomplete="off">
+          <button type="submit" aria-label="Buscar">⌕</button>
+        </form>
+      </div>
+
+      <div id="featured"></div>
+      <h2 class="section-title" id="list-title">Publicações recentes</h2>
+      <div class="grid" id="posts" aria-live="polite">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Caderno Verde</strong> · cultivado com paciência e café ☕</p>
+      <p>© <span data-year></span> · Blog pessoal sobre jardinagem urbana</p>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
